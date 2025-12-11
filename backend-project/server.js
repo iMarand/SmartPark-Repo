@@ -16,7 +16,8 @@ const PORT = process.env.PORT;
 const URL_ORIGIN = `http://${process.env.HOST}:${PORT}`;
 
 app.use(cors({
-	origin: URL_ORIGIN,
+	// origin: URL_ORIGIN,
+	origin: "http://localhost:5173",
 	credentials: true
 }));
 
