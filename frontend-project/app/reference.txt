@@ -1,0 +1,503 @@
+1. INTEGRATED SITUATION
+Scenario
+SmartPark is company located in Rubavu District, western province of Rwanda.
+It provides multiple car-related services. It is struggling with inefficiencies due to
+its manual, paper based system for managing car washing sales. The receptionist
+manually records car details including license plate, type, size, driver's name,
+phone number and records service package. The receptionist also records date,
+package type with its associated cost for the car. At the end of the wash, the
+receptionist records the amount paid for the service offered to car. This manual
+process is inefficient, prone to errors and makes it difficult to tack service,
+payment and generate invoice efficiently. The SmartPark needs a web based
+application that handles the management of car washing sales process. The
+system should allow the receptionist to digitally record car, manage service
+packages, track payments and generate reports.
+Task: Develop Car washing sales management System (CWSMS)
+As a full stack developer, you are given 6 hours to develop that web based
+application by:
+1. Using attributes provided below, design an Entity Relationship Diagram
+(ERD) that represents the relationship between their entities.
+Identify appropriate primary keys and foreign keys based on the
+relationships among the entities.
+Entities and attributes are:
+1. Package(PackageNumber,PackageName,PackageDescription,Pác
+kagePrice)
+2. Car(PlateNumber, CarType, CarSize, DriverName,
+PhoneNumber)
+3. ServicePackage(RecordNumber,SeviceDate)
+4. Payment(PaymentNumber,AmountPaid, PaymentDate)
+> ERD should be drawn before using the computer.
+> ERD should be drawn on plain paper using pencils.
+
+> ERD should indicate cardinalities, relationships with correct
+
+symbols
+2. Creating database called CWSMS with Car, Package, Payment,
+ServicePackage tables as designed in ERD.
+> Use this information for ServicePackage
+
+PackageName | PackageDescription               |  PackagePrice
+
+Basic wash  | Exterior hand wash               |  5000 rwf
+Classic wash| Interior hand wash               |  10,000 rwf
+Premium wash| Exterior and Interior hand wash, |  20,000 rwf
+
+
+
+3. Saving your work in your real names in a folder called
+(FirstName_LastName_Practical_Exam_2025).
+4. Preparing React.js Front-end application development environment by
+installing required modules and dependencies
+5. Preparing JavaScript runtime environment for Node.js
+6. Creating react.js components with UI features that will enable user to
+input his data in the tables above and display required reports.
+> Menu bar/Pages of web application should include Car,Packages,
+ServicePackage, Payment, Reports and Logout options.
+> The web application should be responsive
+7.Creating react.js components with UI features that will enable user to
+input his data in the tables above and display required reports.
+8. Developing backend and frontend of parking sales management system.
+Name backend project folder as backend-project and frontend project
+folder as frontend-project.
+> Use Tailwind CSS to implement UI design.
+Your backend application should communicate to MySQL
+database/MongoDB to perform CRUD operations of using Node.js runtime
+
+Note: 1.Insert operation should be used on all four (4) forms (Car, Services,
+ServiceRecord, Payment).
+2. Delete, update, retrieve operations should only be used on
+ServiceRecord form.
+9. Creating react.js components with UI features that will enable user to
+input his data in the tables above and display required reports.
+10. Creating a session based login user account having username and
+password.
+11. Integrating your react.js application to backend application using Axios
+to enable interaction of your react.js application with node.js application.
+12. Generating a bill of package to the driver.
+13. Generating daily reports containing PlateNumber,
+PackageName,
+
+PackageDescription , AmountPaid and PaymentDate.
+14. Removing permanently your project with its related configurations after
+being marked.
+>Ask permission to the assessor before removing your project.
+
+
+Package table
+
+Assessment
+
+Indicators
+
+Elements of indicators
+
+Primary key is applied in
+
+Payment table
+Primary key is applied in
+
+ServicePackage table
+ParkinRecord Foreign key is
+applied in Payment
+Table
+Car Foreign key is applied
+
+in ServicePackage table
+Package Foreign key is
+
+
+applied in ServicePack age
+table
+
+2.4.React
+
+basics
+
+are
+Function is declared
+
+2
+
+correctly applied based on
+Return
+
+method
+
+application
+
+Included
+
+requirements.
+
+Function is exported
+
+1
+
+Component is mounted to
+
+2
+
+the DOM
+JSX is used inside return
+
+1
+
+Method
+JSX is well structured
+
+1
+
+Login form is created
+
+1
+
+Car form is created
+
+1
+
+Package form is created
+
+1
+
+ServicePackage
+
+form is
+
+1
+
+Created
+Payment form is created
+
+1
+
+2.5.U1
+.- navigation
+
+is
+
+Routes are configured
+correctly applied based on
+Routing is performed.
+
+1
+
+application
+
+Links are created
+
+2
+
+requirements
+
+Navigation
+
+between
+
+2
+
+components is enabled
+
+2.6.Tailwind
+
+utility
+
+Tailwind CSS is installed
+
+1
+
+classes
+
+are
+
+correctly
+Tailwind
+
+CSS
+
+1
+
+Applied based on UI Design.
+Configured
+Tailwind is imported in
+
+1
+
+the project
+
+based
+
+on
+
+backend
+PUT endpoint is created
+
+N
+
+functionalities
+
+DELETE
+
+endpoint
+
+is
+
+2
+
+Created
+
+Assessment
+
+Indicators
+
+Elements of indicators
+
+Observation:
+Yes
+
+Insert statement is used
+
+2
+
+Select statement is used
+
+2
+
+Update statement is used
+
+2
+
+Delete statement is used
+
+2
+
+2.11.API
+
+integration
+
+is
+
+API
+requests
+folder
+
+is
+
+properly
+
+implemented
+Created
+
+based
+
+User API JS file is created
+
+1
+
+on
+
+user
+
+requirements
+
+Car API file is created
+Package API file is created
+Paymeht
+
+API file is
+
+1
+
+Created
+ServicePackage API file is
+
+1
+
+Created
+Axios is imported
+
+1
+
+API client is set
+
+1
+
+POST
+
+http
+method
+
+is
+
+2
+
+Used
+Base URL parameter is
+
+2
+
+Passed
+
+2.12.User Authentication,
+
+Form data is validated
+
+2
+
+Authorization
+
+and
+
+Password
+
+nput
+
+is
+
+1
+
+Accountability (AAA) are
+
+Encrypted
+
+carefully applied based on
+
+Duplicate data entry is
+
+2
+
+NPM
+
+Universal
+
+Eliminated
+
+Access Control (UAC)
+
+Password
+
+recovery
+
+is
+
+2
+
+Implemented
+process are stated
+
+criteria
+
+Indicators
+
+The
+use/function/application
+
+2
+
+Elements of indicators
+
+/importance
+product is stated
+
+the
+
+Challenges/difficulties
+
+1
+
+met are stated
+Ways to overcome the
+
+1
+
+challenges are stated
+Candidate voice is audible
+
+1
+
+Body language is used
+
+Usability
+
+is
+
+Input validation prevents
+
+2
+
+correctly
+
+tested
+
+invalid data
+
+according
+
+to
+
+expected
+Form submission saves
+
+2
+
+results
+
+Data
+Dat
+
+retrieval
+Records
+
+2
+
+Update
+
+functionality
+
+Works
+
+2
+
+Delete functionality works
+
+UI navigation is
+
+Navigation
+
+menus
+
+correctly applied
+
+Interactive
+
+1
+
+based on
+
+Buttons are interactive
+
+1
+
+application
+
+Fonts style is consistent
+
+1
+
+requirements
+
+Intuitive colors are used
+Ul colors are consistent
+
+3
+
+Bill is generated
+
+3
+
+Generated bill is relevant
+Daily report is generated
+
+3
+
+Generated daily report
+Relevant
